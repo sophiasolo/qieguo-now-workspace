@@ -1,6 +1,6 @@
 {
   "updated": "1123-1129",
-  "generated": "2026-11-30 10:26",
+  "generated": "2026-11-30 10:55",
   "kpi": {
     "groups": 741,
     "stores": 702,
@@ -230,7 +230,7 @@
     "join_total": 5480,
     "week_loss": 52,
     "funnel": {
-      "scan": 445,
+      "scan": 317,
       "add": 275,
       "join": 189
     },
@@ -276,7 +276,7 @@
       "join_total": 334,
       "week_loss": 18,
       "funnel": {
-        "scan": 128,
+        "scan": null,
         "add": 136,
         "join": 86
       },
