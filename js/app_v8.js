@@ -2516,6 +2516,7 @@ function renderAcquisition(){
            '<th style="text-align:right;padding:7px 8px;font-weight:600">加好友</th>'+
            '<th style="text-align:right;padding:7px 8px;font-weight:600">进群</th>'+
            '<th style="text-align:right;padding:7px 8px;font-weight:600">本周流失</th>'+
+           '<th style="text-align:right;padding:7px 8px;font-weight:600;vertical-align:bottom">累计加好友<span style="display:block;font-weight:400;font-size:10px;color:var(--text-muted);line-height:1.2">去重</span></th>'+
            '<th style="text-align:right;padding:7px 8px;font-weight:600">累计进群</th>'+
            '<th style="text-align:left;padding:7px 8px;font-weight:600;width:26%">进群占比</th>';
     var tb='';
@@ -2528,6 +2529,7 @@ function renderAcquisition(){
       tb+='<td style="text-align:right;padding:9px 8px">'+(fn.add||0)+'</td>';
       tb+='<td style="text-align:right;padding:9px 8px;font-weight:600">'+(fn.join||0)+'</td>';
       tb+='<td style="text-align:right;padding:9px 8px;color:var(--red)">'+(r.o.week_loss||0)+'</td>';
+      tb+='<td style="text-align:right;padding:9px 8px">'+(r.o.scan_total!=null?fmt(r.o.scan_total):'—')+'</td>';
       tb+='<td style="text-align:right;padding:9px 8px">'+fmt(r.o.join_total)+'</td>';
       tb+='<td style="padding:9px 8px"><div style="display:flex;align-items:center;gap:8px"><div style="height:6px;background:rgba(0,0,0,.06);border-radius:3px;overflow:hidden;flex:1;min-width:40px"><div style="height:6px;width:'+Math.min(100,Math.max(2,sh)).toFixed(1)+'%;background:'+r.color+';border-radius:3px"></div></div><span style="font-size:11px;color:var(--text-dim);width:44px;text-align:right">'+sh.toFixed(1)+'%</span></div></td>';
       tb+='</tr>';
@@ -2538,11 +2540,12 @@ function renderAcquisition(){
     tb+='<td style="text-align:right;padding:9px 8px;font-weight:700">'+(f.add||0)+'</td>';
     tb+='<td style="text-align:right;padding:9px 8px;font-weight:700;color:var(--brand-dark)">'+(f.join||0)+'</td>';
     tb+='<td style="text-align:right;padding:9px 8px;font-weight:700;color:var(--red)">'+(a.week_loss||0)+'</td>';
+    tb+='<td style="text-align:right;padding:9px 8px;font-weight:700">'+(a.scan_total!=null?fmt(a.scan_total):'—')+'</td>';
     tb+='<td style="text-align:right;padding:9px 8px;font-weight:700">'+fmt(a.join_total)+'</td>';
     tb+='<td style="padding:9px 8px;font-size:11px;color:var(--text-dim)">占社群总进群 '+acqPctText(share)+'</td>';
     tb+='</tr>';
     document.getElementById('channelCompare').innerHTML='<table style="width:100%;font-size:12px;border-collapse:collapse"><thead><tr style="color:var(--text-dim);font-size:11px">'+th+'</tr></thead><tbody>'+tb+'</tbody></table>'+
-      '<div style="font-size:10px;color:var(--text-muted);margin-top:10px;line-height:1.6">※ 合计＝三渠道直接相加（看板口径）：同一客户带多个渠道标签会重复计入；进群占比分母＝三渠道进群合计 '+(f.join||0)+' 人；累计＝各渠道历史累计进群（含去重口径差异，仅供参考）。</div>';
+      '<div style="font-size:10px;color:var(--text-muted);margin-top:10px;line-height:1.6">※ 累计加好友＝各渠道历史累计添加好友数（客户去重口径，同社群周报看板 KPI）；累计进群＝各渠道历史累计进群。合计＝三渠道直接相加（看板口径）：同一客户带多个渠道标签会重复计入；进群占比分母＝三渠道进群合计 '+(f.join||0)+' 人。</div>';
 
     // ===== 随单卡 =====
     document.getElementById('communityFunnel').innerHTML=acqFunnelHtml(sf,ACQ_COLOR.suidan)+
