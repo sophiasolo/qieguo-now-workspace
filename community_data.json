@@ -1,14 +1,14 @@
 {
-  "updated": "1123-1129",
-  "generated": "2026-11-30 14:03",
+  "updated": "1130-1206",
+  "generated": "2026-12-07 10:22",
   "kpi": {
-    "groups": 741,
-    "stores": 702,
-    "members": 30395,
-    "join": 239,
-    "quit": 306,
-    "net": -67,
-    "penetration": 91.8
+    "groups": 740,
+    "stores": 701,
+    "members": 30457,
+    "join": 220,
+    "quit": 316,
+    "net": -96,
+    "penetration": 91.9
   },
   "weeks": [
     "0504-0510",
@@ -40,7 +40,8 @@
     "1102-1108",
     "1109-1115",
     "1116-1122",
-    "1123-1129"
+    "1123-1129",
+    "1130-1206"
   ],
   "data": {
     "0504-0510": {
@@ -222,99 +223,105 @@
       "quit": 306,
       "net": -67,
       "retention": 86.61
+    },
+    "1130-1206": {
+      "join": 220,
+      "quit": 316,
+      "net": -96,
+      "retention": 92.51
     }
   },
   "churn_count": 0,
   "acquisition": {
-    "scan_total": 7083,
-    "join_total": 5480,
+    "scan_total": 7337,
+    "join_total": 5646,
     "week_loss": 52,
     "funnel": {
       "scan": 445,
-      "add": 271,
-      "join": 189
+      "add": 250,
+      "join": 166
     },
-    "week_join_rate": 69.7,
+    "week_join_rate": 66.4,
     "retention": {
       "h24": 91.3,
-      "d7": 89.9,
+      "d7": 90.0,
       "d15": 88.9,
       "d30": 87.3
     },
     "hist_join_rate": 81.4,
     "channels_total": {
-      "add": 271,
-      "join": 189,
-      "join_share": 79.1
+      "add": 250,
+      "join": 166,
+      "join_share": 75.5
     },
-    "week_total_join": 239,
+    "week_total_join": 220,
     "suidan": {
-      "scan_total": 5064,
-      "join_total": 4127,
-      "week_loss": 20,
+      "scan_total": 5113,
+      "join_total": 4163,
+      "week_loss": 18,
       "funnel": {
-        "scan": 107,
-        "add": 67,
-        "join": 59
+        "scan": 91,
+        "add": 49,
+        "join": 36
       },
       "retention": {
         "h24": 91.3,
-        "d7": 89.9,
+        "d7": 90.0,
         "d15": 88.9,
         "d30": 87.3
       },
       "hist_join_rate": 81.4,
       "coverage": {
-        "rate": 26.6,
-        "a": 14,
-        "b": 173,
-        "c": 515
+        "rate": 26.8,
+        "a": 10,
+        "b": 178,
+        "c": 513
       }
     },
     "miniapp": {
-      "scan_total": 510,
-      "join_total": 334,
-      "week_loss": 18,
+      "scan_total": 656,
+      "join_total": 424,
+      "week_loss": 22,
       "funnel": {
-        "scan": 128,
-        "add": 133,
-        "join": 86
+        "scan": 145,
+        "add": 142,
+        "join": 90
       },
       "retention": {
-        "h24": 86.7,
-        "d7": 85.5,
-        "d15": 85.3,
-        "d30": 85.3
+        "h24": 86.9,
+        "d7": 86.0,
+        "d15": 85.7,
+        "d30": 85.2
       },
-      "hist_join_rate": 65.5,
+      "hist_join_rate": 64.6,
       "coverage": {
-        "rate": 93.6,
-        "a": 103,
-        "b": 554,
-        "c": 45
+        "rate": 93.9,
+        "a": 105,
+        "b": 553,
+        "c": 43
       },
       "launch": "2026-11-06"
     },
     "taika": {
-      "scan_total": 1509,
-      "join_total": 1019,
-      "week_loss": 14,
+      "scan_total": 1568,
+      "join_total": 1059,
+      "week_loss": 12,
       "funnel": {
-        "scan": 210,
-        "add": 71,
-        "join": 44
+        "scan": 209,
+        "add": 59,
+        "join": 40
       },
       "retention": {
-        "h24": 89.3,
+        "h24": 89.2,
         "d7": 87.8,
-        "d15": 87.2,
-        "d30": 85.3
+        "d15": 87.1,
+        "d30": 85.2
       },
       "hist_join_rate": 67.8,
       "coverage": {
         "rate": 93.9,
-        "a": 50,
-        "b": 609,
+        "a": 44,
+        "b": 614,
         "c": 43
       },
       "first_week": false
