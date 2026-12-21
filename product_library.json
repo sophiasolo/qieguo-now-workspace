@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-14T14:30:56.992129",
-  "source": "点单平台订单明细表-2026-12-13.xls",
-  "total_products": 247,
+  "updated": "2026-12-21T14:30:29.375874",
+  "source": "点单平台订单明细表-2026-12-20.xls",
+  "total_products": 234,
   "categories": [
     "🎯 当家爆款",
     "🆕 网红创新",
@@ -13,1113 +13,1057 @@
     {
       "name": "【果切】麒麟西瓜",
       "spec": "500g",
-      "price": 10.8,
-      "sales": 372,
-      "orders": 344,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【豪华三拼】自选",
-      "spec": "350g",
-      "price": 15.8,
-      "sales": 180,
-      "orders": 132,
+      "price": 9.8,
+      "sales": 438,
+      "orders": 395,
       "category": "📦 经典果切"
     },
     {
       "name": "【大四拼】自选",
       "spec": "600g",
-      "price": 19.8,
-      "sales": 174,
-      "orders": 107,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【三拼】西瓜+哈密瓜+甜瓜",
-      "spec": "350g",
-      "price": 11.8,
-      "sales": 156,
-      "orders": 133,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【四拼】即食绿果+红火+橙子+凤梨",
-      "spec": "600g",
-      "price": 17.8,
-      "sales": 125,
-      "orders": 86,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【酸奶捞】自选",
-      "spec": "450g",
-      "price": 14.8,
-      "sales": 122,
-      "orders": 111,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【果切】麒麟西瓜",
-      "spec": "350g",
-      "price": 8.8,
-      "sales": 113,
-      "orders": 106,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【原味干噎】菠萝蜜夹干噎酸奶",
-      "spec": "200g",
-      "price": 17.8,
-      "sales": 111,
-      "orders": 105,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【果切】凤梨",
-      "spec": "500g",
-      "price": 15.8,
-      "sales": 109,
-      "orders": 100,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【大三拼】自选",
-      "spec": "600g",
-      "price": 16.8,
-      "sales": 103,
-      "orders": 66,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【四拼】芒果+西瓜+哈密瓜+甜瓜",
-      "spec": "600g",
-      "price": 18.8,
-      "sales": 100,
-      "orders": 96,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【果切】芒果",
-      "spec": "250g",
-      "price": 11.8,
-      "sales": 95,
-      "orders": 94,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】凤梨",
-      "spec": "250g",
-      "price": 9.8,
-      "sales": 88,
-      "orders": 86,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【自选三盒】",
-      "spec": ".",
-      "price": 38.8,
-      "sales": 87,
-      "orders": 82,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【商务五拼】自选",
-      "spec": "1000g",
-      "price": 41.8,
-      "sales": 84,
-      "orders": 14,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【自选干噎】酸奶膏",
-      "spec": "约250g",
-      "price": 15.8,
-      "sales": 82,
-      "orders": 57,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【天作之合】凤梨乌梅+乌梅小番茄",
-      "spec": "350g",
-      "price": 16.8,
-      "sales": 79,
-      "orders": 79,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【自选果盒】草莓自选果盒.500g",
-      "spec": "500g",
-      "price": 14.8,
-      "sales": 78,
-      "orders": 69,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【剥肉】红柚.250g",
-      "spec": "250g",
-      "price": 7.8,
-      "sales": 77,
-      "orders": 74,
+      "price": 20.8,
+      "sales": 240,
+      "orders": 148,
       "category": "🥗 拼盘套餐"
     },
     {
       "name": "【四拼】即食绿果+凤梨+橙子+甜瓜",
       "spec": "600g",
       "price": 18.8,
-      "sales": 74,
+      "sales": 173,
+      "orders": 165,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【三拼】西瓜+哈密瓜+甜瓜",
+      "spec": "350g",
+      "price": 9.8,
+      "sales": 139,
+      "orders": 130,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【豪华三拼】自选",
+      "spec": "350g",
+      "price": 10.8,
+      "sales": 127,
+      "orders": 113,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【果切】即食绿果",
+      "spec": "2个切盒（约200g）",
+      "price": 8.8,
+      "sales": 126,
+      "orders": 122,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【天作之合】凤梨乌梅+乌梅小番茄",
+      "spec": "350g",
+      "price": 13.8,
+      "sales": 124,
+      "orders": 121,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【酸奶捞】自选",
+      "spec": "450g",
+      "price": 13.8,
+      "sales": 117,
+      "orders": 104,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【果切】凤梨",
+      "spec": "500g",
+      "price": 13.8,
+      "sales": 117,
+      "orders": 116,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【果切】丹东草莓",
+      "spec": "250g",
+      "price": 18.8,
+      "sales": 111,
+      "orders": 96,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【四拼】芒果+西瓜+哈密瓜+甜瓜",
+      "spec": "600g",
+      "price": 20.8,
+      "sales": 111,
+      "orders": 103,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【自选干噎】菠萝蜜夹干噎酸奶",
+      "spec": "200g",
+      "price": 17.8,
+      "sales": 99,
+      "orders": 90,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【切段去节】甘蔗",
+      "spec": "500g",
+      "price": 9.8,
+      "sales": 94,
+      "orders": 80,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【果切】芒果",
+      "spec": "250g",
+      "price": 11.8,
+      "sales": 93,
+      "orders": 93,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【大三拼】自选",
+      "spec": "600g",
+      "price": 16.8,
+      "sales": 91,
       "orders": 68,
       "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【mini三拼】草莓+即食绿果+蓝莓",
+      "spec": "220g",
+      "price": 12.8,
+      "sales": 91,
+      "orders": 85,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【mini拼】橙子+哈密瓜",
+      "spec": "220g",
+      "price": 6.8,
+      "sales": 86,
+      "orders": 84,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【双拼】自选",
+      "spec": "350g",
+      "price": 10.8,
+      "sales": 83,
+      "orders": 81,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【至尊mini拼】JJ车厘子+草莓",
+      "spec": "220g",
+      "price": 19.8,
+      "sales": 81,
+      "orders": 73,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【果切】麒麟西瓜",
+      "spec": "350g",
+      "price": 7.8,
+      "sales": 79,
+      "orders": 77,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【自选干噎】草莓芒果酸奶膏",
+      "spec": "约250g",
+      "price": 17.8,
+      "sales": 75,
+      "orders": 70,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【整装】云南花香蓝莓",
+      "spec": "1盒",
+      "price": 14.8,
+      "sales": 75,
+      "orders": 70,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【天作之合】凤梨乌梅+乌梅小番茄",
+      "spec": "250g",
+      "price": 11.8,
+      "sales": 73,
+      "orders": 72,
+      "category": "🆕 网红创新"
     },
     {
       "name": "【乐享桶】霸气西瓜桶",
       "spec": "含桶约1000g",
       "price": 18.8,
       "sales": 72,
-      "orders": 71,
+      "orders": 72,
       "category": "🎯 当家爆款"
     },
     {
-      "name": "【双拼】自选",
-      "spec": "350g",
-      "price": 13.8,
-      "sales": 65,
-      "orders": 62,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【果切】即食绿果",
-      "spec": "2个切盒（约200g）",
-      "price": 8.8,
-      "sales": 64,
-      "orders": 59,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【天作之合】凤梨乌梅+乌梅小番茄",
-      "spec": "250g",
-      "price": 13.8,
-      "sales": 62,
-      "orders": 61,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【追剧搭子】",
-      "spec": ".",
-      "price": 27.8,
-      "sales": 62,
-      "orders": 62,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【原味干噎】阳光玫瑰夹干噎酸奶",
-      "spec": "170g",
-      "price": 11.8,
-      "sales": 61,
-      "orders": 57,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【原味干噎】草莓芒果蓝莓干噎酸奶碗",
-      "spec": "约170g",
-      "price": 16.8,
-      "sales": 58,
-      "orders": 56,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【洗净尝鲜】JJ车厘子",
-      "spec": "170g",
-      "price": 28.8,
-      "sales": 56,
-      "orders": 50,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】即食绿果",
-      "spec": "220g",
-      "price": 9.8,
-      "sales": 50,
-      "orders": 50,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】哈密瓜",
-      "spec": "250g",
-      "price": 9.8,
-      "sales": 50,
-      "orders": 50,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】芒果",
-      "spec": "500g",
-      "price": 17.8,
-      "sales": 46,
-      "orders": 45,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【至尊mini拼】JJ车厘子+草莓",
-      "spec": "220g",
-      "price": 28.8,
-      "sales": 46,
-      "orders": 44,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【果切】哈密瓜",
-      "spec": "500g",
-      "price": 12.8,
-      "sales": 44,
-      "orders": 41,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【现切尖果】黑钻凤梨",
-      "spec": "250g",
-      "price": 15.8,
-      "sales": 44,
-      "orders": 42,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【整装】精品蓝莓",
-      "spec": "1盒",
-      "price": 15.8,
-      "sales": 43,
-      "orders": 34,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【自选干噎】草莓芒果酸奶膏",
-      "spec": "约250g",
-      "price": 17.8,
-      "sales": 43,
-      "orders": 41,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【原味干噎】凤梨夹干噎酸奶",
-      "spec": "200g",
-      "price": 15.8,
-      "sales": 43,
-      "orders": 42,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【果切】橙子",
-      "spec": "250g",
-      "price": 9.8,
-      "sales": 42,
-      "orders": 40,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】秋月梨(易氧化)",
-      "spec": "250g",
-      "price": 9.8,
-      "sales": 42,
-      "orders": 41,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【自选干噎】草莓夹干噎酸奶",
-      "spec": "200g",
-      "price": 20.8,
-      "sales": 42,
-      "orders": 40,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【经典热销】西瓜500g+芒果250g",
-      "spec": "750g",
-      "price": 18.8,
-      "sales": 41,
-      "orders": 40,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【网红乌梅系列】",
-      "spec": "350g",
-      "price": 10.8,
-      "sales": 39,
-      "orders": 35,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【洗净】阳光玫瑰",
-      "spec": "250g",
-      "price": 9.8,
-      "sales": 37,
-      "orders": 36,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【切段去节】甘蔗",
-      "spec": "500g",
-      "price": 9.8,
-      "sales": 36,
-      "orders": 31,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】麒麟西瓜",
-      "spec": "250g",
-      "price": 8.8,
-      "sales": 36,
-      "orders": 34,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【晚间特惠】红柚350g+阳光玫瑰250g",
-      "spec": "600g",
-      "price": 14.8,
-      "sales": 36,
-      "orders": 35,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【乌乌乌】阳光玫瑰夹乌梅+凤梨乌梅+乌梅小番茄",
-      "spec": "300g",
-      "price": 15.8,
-      "sales": 35,
-      "orders": 29,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【四拼】阳光玫瑰+哈密瓜+红火+凤梨",
-      "spec": "600g",
-      "price": 17.8,
-      "sales": 35,
-      "orders": 29,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【自选干噎】酸奶碗",
-      "spec": "约170g",
-      "price": 15.8,
-      "sales": 35,
-      "orders": 33,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【莓好下班】",
-      "spec": ".",
-      "price": 23.8,
-      "sales": 34,
-      "orders": 34,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】甜瓜",
-      "spec": "250g",
-      "price": 8.8,
-      "sales": 34,
-      "orders": 33,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】丹东草莓",
-      "spec": "250g",
-      "price": 18.8,
-      "sales": 34,
-      "orders": 31,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【自选干噎】芒果船系列",
-      "spec": "约300g-350g",
-      "price": 19.8,
-      "sales": 34,
-      "orders": 32,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【双拼】芒果+西瓜",
-      "spec": "350g",
-      "price": 14.8,
-      "sales": 32,
-      "orders": 28,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【果切】丹东草莓",
-      "spec": "200g",
-      "price": 17.8,
-      "sales": 32,
-      "orders": 32,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【网红乌梅系列】",
-      "spec": "250g",
-      "price": 8.8,
-      "sales": 32,
-      "orders": 29,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【剥肉】红柚",
+      "name": "【果切】凤梨",
       "spec": "250g",
       "price": 7.8,
-      "sales": 31,
-      "orders": 31,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【果切】即食绿果",
-      "spec": "350g",
-      "price": 12.8,
-      "sales": 31,
-      "orders": 29,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【酸奶捞】自选",
-      "spec": "250g",
-      "price": 9.8,
-      "sales": 30,
-      "orders": 29,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【车厘子自选】JJ车厘子混合自选果盒",
-      "spec": "约240~280g",
-      "price": 15.8,
-      "sales": 30,
-      "orders": 18,
+      "sales": 70,
+      "orders": 70,
       "category": "📦 经典果切"
     },
     {
       "name": "【洗净尝鲜】智利JJ车厘子",
       "spec": "300g",
-      "price": 39.8,
-      "sales": 30,
-      "orders": 23,
+      "price": 48.8,
+      "sales": 68,
+      "orders": 62,
       "category": "📦 经典果切"
     },
     {
-      "name": "【切片】甘蔗",
-      "spec": "350g",
-      "price": 10.8,
-      "sales": 29,
-      "orders": 26,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】凤梨",
-      "spec": "350g",
-      "price": 12.8,
-      "sales": 29,
-      "orders": 29,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】草莓",
-      "spec": "200g",
-      "price": 17.8,
-      "sales": 29,
-      "orders": 28,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】甜瓜",
+      "name": "【自选果盒】草莓自选果盒.500g",
       "spec": "500g",
-      "price": 12.8,
-      "sales": 29,
-      "orders": 27,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【商务五拼】西瓜+哈密瓜+甜瓜+芒果+乌梅小番茄",
-      "spec": "1000g",
-      "price": 36.8,
-      "sales": 29,
-      "orders": 4,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【解腻CP】",
-      "spec": "600g",
-      "price": 19.8,
-      "sales": 28,
-      "orders": 28,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【四拼】红柚+芒果+哈密瓜+甜瓜",
-      "spec": "600g",
       "price": 17.8,
-      "sales": 28,
-      "orders": 16,
+      "sales": 66,
+      "orders": 56,
       "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【玫瑰干噎】菠萝蜜夹干噎酸奶",
-      "spec": "200g",
-      "price": 18.8,
-      "sales": 28,
-      "orders": 28,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【整装】阳光玫瑰一串约1.3斤",
-      "spec": ".",
-      "price": 14.8,
-      "sales": 28,
-      "orders": 26,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【现榨果汁】橙汁",
-      "spec": "500ml",
-      "price": 15.8,
-      "sales": 28,
-      "orders": 22,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【原味干噎】芒果柚子蓝莓干噎酸奶碗",
-      "spec": "约170g",
-      "price": 14.8,
-      "sales": 27,
-      "orders": 27,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【草莓四拼】自选",
-      "spec": "600g",
-      "price": 20.8,
-      "sales": 27,
-      "orders": 23,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【洗净】阳光玫瑰",
-      "spec": "350g",
-      "price": 10.8,
-      "sales": 27,
-      "orders": 25,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【整装】耙耙柑",
-      "spec": "约450~500g",
-      "price": 8.8,
-      "sales": 27,
-      "orders": 19,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【鲜剥】菠萝蜜",
-      "spec": "250g",
-      "price": 15.8,
-      "sales": 27,
-      "orders": 27,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】草莓",
-      "spec": "250g",
-      "price": 18.8,
-      "sales": 27,
-      "orders": 23,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【下班果盒】绿果+三拼+酸奶捞",
-      "spec": "820g",
-      "price": 24.8,
-      "sales": 26,
-      "orders": 26,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【现榨果汁】西瓜汁",
-      "spec": "500ml",
-      "price": 16.8,
-      "sales": 26,
-      "orders": 19,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】哈密瓜",
-      "spec": "350g",
-      "price": 9.8,
-      "sales": 26,
-      "orders": 25,
-      "category": "📦 经典果切"
     },
     {
       "name": "【剥肉】红柚",
-      "spec": "500g",
-      "price": 12.8,
-      "sales": 26,
-      "orders": 25,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【果切】红心芭乐",
       "spec": "250g",
-      "price": 9.8,
-      "sales": 26,
-      "orders": 26,
-      "category": "📦 经典果切"
+      "price": 7.8,
+      "sales": 60,
+      "orders": 56,
+      "category": "🥗 拼盘套餐"
     },
     {
-      "name": "【mini三拼】草莓+即食绿果+蓝莓",
-      "spec": "220g",
-      "price": 12.8,
-      "sales": 25,
-      "orders": 23,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】红心火龙果",
+      "name": "【草莓双拼】自选",
       "spec": "350g",
-      "price": 9.8,
-      "sales": 24,
-      "orders": 23,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【原味干噎】菠萝蜜干噎酸奶抱草莓",
-      "spec": "约200g",
-      "price": 18.8,
-      "sales": 24,
-      "orders": 24,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【mini拼】草莓+哈密瓜",
-      "spec": "220g",
       "price": 16.8,
-      "sales": 23,
-      "orders": 23,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【三拼】芒果+凤梨+西瓜",
-      "spec": "350g",
-      "price": 12.8,
-      "sales": 23,
-      "orders": 22,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【现榨果汁】西瓜汁",
-      "spec": "350ml",
-      "price": 13.8,
-      "sales": 22,
-      "orders": 16,
+      "sales": 58,
+      "orders": 58,
       "category": "📦 经典果切"
     },
     {
-      "name": "【mini拼】草莓+即食绿果",
-      "spec": "220g",
-      "price": 17.8,
-      "sales": 22,
-      "orders": 22,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【果切】秋月梨(易氧化)",
-      "spec": "350g",
-      "price": 12.8,
-      "sales": 22,
-      "orders": 22,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【整果】香蕉",
-      "spec": "约1斤",
-      "price": 9.8,
-      "sales": 22,
-      "orders": 22,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【自选干噎】菠萝蜜干噎酸奶抱蓝莓",
-      "spec": "200g",
+      "name": "【果切】草莓",
+      "spec": "250g",
       "price": 18.8,
-      "sales": 21,
-      "orders": 17,
-      "category": "🆕 网红创新"
+      "sales": 58,
+      "orders": 55,
+      "category": "📦 经典果切"
     },
     {
       "name": "【果切】芒果",
-      "spec": "350g",
-      "price": 14.8,
-      "sales": 20,
-      "orders": 20,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【秘制】脆爽青芒(自选口味)",
-      "spec": "250g",
-      "price": 8.8,
-      "sales": 20,
-      "orders": 20,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【四拼】草莓+西瓜+哈密瓜+甜瓜",
-      "spec": "600g",
-      "price": 19.8,
-      "sales": 20,
-      "orders": 19,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【四拼】阳光玫瑰+凤梨乌梅+西瓜+芒果",
-      "spec": "600g",
-      "price": 20.8,
-      "sales": 20,
-      "orders": 19,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【双拼】草莓+西瓜",
-      "spec": "350g",
-      "price": 17.8,
-      "sales": 19,
-      "orders": 18,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【四拼】即食绿果+梨+苹果+芒果",
-      "spec": "600g",
-      "price": 18.8,
-      "sales": 19,
-      "orders": 9,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【暖冬限定】豪华自选五拼果盒",
       "spec": "500g",
-      "price": 16.8,
-      "sales": 18,
-      "orders": 18,
+      "price": 15.8,
+      "sales": 58,
+      "orders": 52,
       "category": "📦 经典果切"
     },
     {
       "name": "【洗净尝鲜】智利JJ车厘子",
       "spec": "170g",
       "price": 25.8,
-      "sales": 17,
-      "orders": 17,
+      "sales": 57,
+      "orders": 57,
       "category": "📦 经典果切"
     },
     {
-      "name": "【四拼】蓝莓+凤梨+西瓜+甜瓜",
-      "spec": "600g",
-      "price": 24.8,
-      "sales": 17,
-      "orders": 15,
-      "category": "🥗 拼盘套餐"
+      "name": "【果切】哈密瓜",
+      "spec": "500g",
+      "price": 9.8,
+      "sales": 55,
+      "orders": 48,
+      "category": "📦 经典果切"
     },
     {
-      "name": "【自选干噎】草莓酸奶碗",
+      "name": "【自选干噎】凤梨夹干噎酸奶",
       "spec": "约200g",
-      "price": 18.8,
-      "sales": 17,
-      "orders": 17,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【自选干噎】草莓芒果船系列",
-      "spec": "约300g~350g",
-      "price": 21.8,
-      "sales": 17,
-      "orders": 17,
-      "category": "🥗 拼盘套餐"
+      "price": 14.8,
+      "sales": 55,
+      "orders": 53,
+      "category": "🆕 网红创新"
     },
     {
       "name": "【剥肉】红柚",
-      "spec": "350g",
-      "price": 9.8,
-      "sales": 17,
-      "orders": 16,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【岭南特色】南姜豪华自选酸嘢果盒",
       "spec": "500g",
-      "price": 19.8,
-      "sales": 17,
-      "orders": 17,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【现榨果汁】橙汁",
-      "spec": "350ml",
-      "price": 12.8,
-      "sales": 16,
-      "orders": 13,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【草莓双拼】自选",
-      "spec": "350g",
-      "price": 19.8,
-      "sales": 16,
-      "orders": 16,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【三拼】红柚+阳光玫瑰+芒果",
-      "spec": "350g",
-      "price": 12.8,
-      "sales": 16,
-      "orders": 10,
+      "price": 9.8,
+      "sales": 53,
+      "orders": 48,
       "category": "🥗 拼盘套餐"
     },
     {
-      "name": "【原味干噎】红心蜜柚夹干噎酸奶",
-      "spec": "200g",
-      "price": 11.8,
-      "sales": 16,
-      "orders": 15,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【双拼】芒果+红柚",
-      "spec": "350g",
-      "price": 12.8,
-      "sales": 16,
-      "orders": 16,
+      "name": "【自选干噎】酸奶膏",
+      "spec": "约250g",
+      "price": 14.8,
+      "sales": 52,
+      "orders": 50,
       "category": "🥗 拼盘套餐"
     },
     {
-      "name": "【果切】羊角蜜",
+      "name": "【草莓四拼】自选",
+      "spec": "600g",
+      "price": 22.8,
+      "sales": 52,
+      "orders": 49,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【果切】凤梨",
+      "spec": "350g",
+      "price": 10.8,
+      "sales": 50,
+      "orders": 49,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【自选干噎】芒果船系列",
+      "spec": "约300g-350g",
+      "price": 19.8,
+      "sales": 50,
+      "orders": 44,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【商务五拼】JJ车厘子+凤梨+西瓜+甜瓜+红心火龙果",
+      "spec": "1000g",
+      "price": 49.8,
+      "sales": 48,
+      "orders": 19,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【网红乌梅系列】",
+      "spec": "250g",
+      "price": 6.8,
+      "sales": 48,
+      "orders": 42,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【秘制】脆爽青芒(自选口味)",
       "spec": "250g",
       "price": 8.8,
-      "sales": 15,
-      "orders": 15,
+      "sales": 46,
+      "orders": 33,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【果切】麒麟西瓜",
+      "spec": "250g",
+      "price": 6.8,
+      "sales": 44,
+      "orders": 43,
       "category": "📦 经典果切"
     },
     {
-      "name": "【新鲜剥肉】金枕榴莲",
-      "spec": "约200~220g",
-      "price": 42.8,
-      "sales": 15,
-      "orders": 13,
-      "category": "💎 高客单"
+      "name": "【三拼】蓝莓+西瓜+橙子",
+      "spec": "350g",
+      "price": 15.8,
+      "sales": 44,
+      "orders": 18,
+      "category": "🥗 拼盘套餐"
     },
     {
-      "name": "【整装】耙耙柑.约1斤",
-      "spec": ".",
-      "price": 8.9,
-      "sales": 15,
-      "orders": 12,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【开孔】泰国椰青.1个",
-      "spec": "1个",
-      "price": 14.8,
-      "sales": 14,
-      "orders": 12,
+      "name": "【果切】哈密瓜",
+      "spec": "250g",
+      "price": 5.8,
+      "sales": 44,
+      "orders": 42,
       "category": "📦 经典果切"
+    },
+    {
+      "name": "【现切尖果】黑钻凤梨",
+      "spec": "250g",
+      "price": 12.8,
+      "sales": 43,
+      "orders": 41,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【自选干噎】阳光玫瑰夹干噎酸奶",
+      "spec": "170g",
+      "price": 11.8,
+      "sales": 42,
+      "orders": 41,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【车厘子自选】JJ车厘子混合自选果盒",
+      "spec": "约240~280g",
+      "price": 15.8,
+      "sales": 42,
+      "orders": 30,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【果切】红心芭乐",
+      "spec": "250g",
+      "price": 8.8,
+      "sales": 40,
+      "orders": 39,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【整装】春见耙耙柑",
+      "spec": "约450~500g",
+      "price": 8.8,
+      "sales": 39,
+      "orders": 31,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【自选干噎】酸奶碗",
+      "spec": "约170g",
+      "price": 15.8,
+      "sales": 38,
+      "orders": 37,
+      "category": "🥗 拼盘套餐"
     },
     {
       "name": "【果切】橙子",
-      "spec": "500g",
-      "price": 15.8,
-      "sales": 14,
-      "orders": 13,
+      "spec": "250g",
+      "price": 7.8,
+      "sales": 37,
+      "orders": 37,
       "category": "📦 经典果切"
     },
     {
-      "name": "【苹果肉桂酸嘢自选】",
-      "spec": "340g",
-      "price": 14.8,
-      "sales": 14,
-      "orders": 13,
+      "name": "【果切】甜瓜",
+      "spec": "250g",
+      "price": 5.8,
+      "sales": 37,
+      "orders": 36,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【原味干噎】草莓芒果蓝莓干噎酸奶碗（苹果肉桂味）",
+      "spec": "约170g",
+      "price": 16.8,
+      "sales": 37,
+      "orders": 31,
       "category": "🆕 网红创新"
     },
     {
-      "name": "【mini拼】JJ车厘子+哈密瓜",
-      "spec": "220g",
-      "price": 24.8,
-      "sales": 14,
-      "orders": 14,
+      "name": "【四拼】阳光玫瑰+凤梨乌梅+西瓜+芒果",
+      "spec": "600g",
+      "price": 20.8,
+      "sales": 36,
+      "orders": 36,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【酸奶捞】自选",
+      "spec": "250g",
+      "price": 9.8,
+      "sales": 35,
+      "orders": 31,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【洗净】阳光玫瑰",
+      "spec": "250g",
+      "price": 6.8,
+      "sales": 34,
+      "orders": 31,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【原味干噎】菠萝蜜干噎酸奶抱草莓",
+      "spec": "约200g",
+      "price": 18.8,
+      "sales": 33,
+      "orders": 32,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【双拼】芒果+西瓜",
+      "spec": "350g",
+      "price": 14.8,
+      "sales": 32,
+      "orders": 29,
       "category": "🥗 拼盘套餐"
     },
     {
-      "name": "【单切尖果】红琇苹果",
-      "spec": "200g",
-      "price": 8.9,
-      "sales": 13,
-      "orders": 11,
-      "category": "📦 经典果切"
+      "name": "【网红乌梅系列】",
+      "spec": "350g",
+      "price": 9.8,
+      "sales": 32,
+      "orders": 30,
+      "category": "🆕 网红创新"
     },
     {
       "name": "【果切】秋月梨(易氧化)",
-      "spec": "500g",
-      "price": 22.8,
-      "sales": 13,
-      "orders": 13,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【双拼】红心火龙果+凤梨",
-      "spec": "350g",
-      "price": 13.8,
-      "sales": 13,
-      "orders": 9,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【一小碗酸奶】草莓混合酸奶捞",
       "spec": "250g",
-      "price": 10.8,
-      "sales": 12,
-      "orders": 11,
+      "price": 6.8,
+      "sales": 32,
+      "orders": 32,
       "category": "📦 经典果切"
     },
     {
       "name": "【草莓三拼】自选",
       "spec": "350g",
-      "price": 19.8,
-      "sales": 12,
-      "orders": 12,
+      "price": 16.8,
+      "sales": 31,
+      "orders": 21,
       "category": "📦 经典果切"
     },
     {
-      "name": "【双拼】羊角蜜+凤梨",
-      "spec": "350g",
-      "price": 13.8,
-      "sales": 12,
-      "orders": 8,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【洗净】阳光玫瑰",
-      "spec": "500g",
-      "price": 12.8,
-      "sales": 11,
-      "orders": 11,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【整果】香蕉",
-      "spec": "约2斤",
-      "price": 12.8,
-      "sales": 11,
-      "orders": 10,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【整装】红心猕猴桃",
-      "spec": "1个",
-      "price": 4.8,
-      "sales": 11,
-      "orders": 3,
+      "name": "【整装】耙耙柑",
+      "spec": "约450~500g",
+      "price": 8.8,
+      "sales": 30,
+      "orders": 23,
       "category": "💎 高客单"
     },
     {
-      "name": "【菠萝蜜抱草莓系列】",
-      "spec": "菠萝蜜抱草莓.200g",
-      "price": 13.8,
-      "sales": 11,
-      "orders": 11,
+      "name": "【鲜剥】菠萝蜜",
+      "spec": "250g",
+      "price": 12.8,
+      "sales": 30,
+      "orders": 30,
       "category": "📦 经典果切"
     },
     {
-      "name": "【现榨果汁】凤梨秋月梨汁",
-      "spec": "350ml",
-      "price": 13.8,
-      "sales": 10,
-      "orders": 9,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【双拼尖果】黑钻凤梨+芒果",
-      "spec": "350g",
-      "price": 16.8,
-      "sales": 10,
-      "orders": 10,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【双拼】草莓+红柚",
-      "spec": "350g",
-      "price": 21.8,
-      "sales": 10,
-      "orders": 10,
+      "name": "【四拼】草莓+JJ车厘子+绿果+芒果",
+      "spec": "600g",
+      "price": 43.8,
+      "sales": 29,
+      "orders": 15,
       "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【整装】阳光玫瑰一串约1.3斤",
+      "spec": ".",
+      "price": 13.8,
+      "sales": 29,
+      "orders": 28,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【三拼】芒果+凤梨+西瓜",
+      "spec": "350g",
+      "price": 12.8,
+      "sales": 29,
+      "orders": 28,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【双拼】芒果+红柚",
+      "spec": "350g",
+      "price": 12.8,
+      "sales": 28,
+      "orders": 27,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【mini拼】草莓+哈密瓜",
+      "spec": "220g",
+      "price": 9.8,
+      "sales": 28,
+      "orders": 27,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【mini拼】JJ车厘子+哈密瓜",
+      "spec": "220g",
+      "price": 16.8,
+      "sales": 27,
+      "orders": 27,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【果切】哈密瓜",
+      "spec": "350g",
+      "price": 7.8,
+      "sales": 26,
+      "orders": 26,
+      "category": "📦 经典果切"
     },
     {
       "name": "【果切】甜瓜",
-      "spec": "350g",
-      "price": 10.8,
-      "sales": 10,
-      "orders": 10,
+      "spec": "500g",
+      "price": 9.8,
+      "sales": 26,
+      "orders": 25,
       "category": "📦 经典果切"
     },
     {
-      "name": "【一碗酸奶】榴莲芒果混合酸奶捞",
-      "spec": "250g",
+      "name": "【现榨果汁】橙汁",
+      "spec": "500ml",
       "price": 15.8,
-      "sales": 10,
-      "orders": 10,
-      "category": "💎 高客单"
+      "sales": 25,
+      "orders": 21,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【洗净】阳光玫瑰",
+      "spec": "350g",
+      "price": 8.8,
+      "sales": 25,
+      "orders": 25,
+      "category": "📦 经典果切"
     },
     {
       "name": "【果切】橙子",
-      "spec": "350g",
+      "spec": "500g",
       "price": 12.8,
-      "sales": 9,
-      "orders": 9,
+      "sales": 25,
+      "orders": 24,
       "category": "📦 经典果切"
     },
     {
       "name": "【果切】脆柿（易氧化）",
       "spec": "2个切盒（约300-350g）",
       "price": 8.8,
-      "sales": 9,
+      "sales": 24,
+      "orders": 24,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【原味干噎】羊角蜜夹干噎酸奶",
+      "spec": "约200g",
+      "price": 12.8,
+      "sales": 24,
+      "orders": 24,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【乌乌乌】阳光玫瑰夹乌梅+凤梨乌梅+乌梅小番茄",
+      "spec": "300g",
+      "price": 15.8,
+      "sales": 23,
+      "orders": 20,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【商务五拼】蓝莓+西瓜+甜瓜+红心火龙果+秋月梨（易氧化）",
+      "spec": "1000g",
+      "price": 39.8,
+      "sales": 23,
       "orders": 9,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【整果】进口香蕉",
+      "spec": "约1斤",
+      "price": 5.8,
+      "sales": 22,
+      "orders": 22,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【商务五拼】金果+西瓜+哈密瓜+芒果+阳光玫瑰",
+      "spec": "1000g",
+      "price": 39.8,
+      "sales": 21,
+      "orders": 17,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【自选干噎】草莓芒果船系列",
+      "spec": "约300g~350g",
+      "price": 21.8,
+      "sales": 21,
+      "orders": 20,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【现榨果汁】西瓜汁",
+      "spec": "500ml",
+      "price": 16.8,
+      "sales": 21,
+      "orders": 20,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【原味干噎】车厘子草莓干噎酸奶苹果船",
+      "spec": "约240-260g",
+      "price": 15.8,
+      "sales": 21,
+      "orders": 16,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【草莓乌梅系列】",
+      "spec": "草莓乌梅.200g",
+      "price": 16.8,
+      "sales": 21,
+      "orders": 21,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【自选干噎】草莓夹干噎酸奶",
+      "spec": "200g",
+      "price": 20.8,
+      "sales": 20,
+      "orders": 20,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【果切】红心火龙果",
+      "spec": "350g",
+      "price": 6.8,
+      "sales": 20,
+      "orders": 18,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【苹果肉桂酸嘢自选】",
+      "spec": "340g",
+      "price": 15.8,
+      "sales": 20,
+      "orders": 20,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【自选干噎】菠萝蜜干噎酸奶抱蓝莓",
+      "spec": "200g",
+      "price": 18.8,
+      "sales": 20,
+      "orders": 20,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【原味干噎】苹果夹干噎酸奶",
+      "spec": "约150g",
+      "price": 12.8,
+      "sales": 20,
+      "orders": 20,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【双拼尖果】黑钻凤梨+芒果",
+      "spec": "350g",
+      "price": 15.8,
+      "sales": 20,
+      "orders": 16,
       "category": "📦 经典果切"
     },
     {
       "name": "【果切】羊角蜜",
-      "spec": "500g",
-      "price": 10.8,
-      "sales": 9,
-      "orders": 8,
+      "spec": "250g",
+      "price": 6.8,
+      "sales": 19,
+      "orders": 19,
       "category": "📦 经典果切"
     },
     {
-      "name": "【玫瑰干噎】秋月梨夹干噎酸奶",
+      "name": "【果切】芒果",
+      "spec": "350g",
+      "price": 16.8,
+      "sales": 19,
+      "orders": 19,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【菠萝蜜抱草莓系列】",
+      "spec": "菠萝蜜抱草莓.200g",
+      "price": 12.8,
+      "sales": 19,
+      "orders": 19,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【四拼】阳光玫瑰+哈密瓜+红火+凤梨",
+      "spec": "600g",
+      "price": 17.8,
+      "sales": 19,
+      "orders": 17,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【三拼】凤梨+即食绿果+橙子",
+      "spec": "350g",
+      "price": 10.8,
+      "sales": 18,
+      "orders": 18,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【原味干噎】红心蜜柚夹干噎酸奶",
       "spec": "200g",
-      "price": 13.8,
-      "sales": 9,
-      "orders": 7,
+      "price": 11.8,
+      "sales": 18,
+      "orders": 18,
       "category": "🆕 网红创新"
     },
     {
-      "name": "【双拼】绿果+橙子",
-      "spec": "350g",
-      "price": 13.8,
-      "sales": 9,
-      "orders": 9,
+      "name": "【四拼】蓝莓+凤梨+西瓜+甜瓜",
+      "spec": "600g",
+      "price": 24.8,
+      "sales": 18,
+      "orders": 17,
       "category": "🥗 拼盘套餐"
     },
     {
       "name": "【鲜剥】菠萝蜜",
       "spec": "500g",
-      "price": 24.8,
+      "price": 22.8,
+      "sales": 18,
+      "orders": 18,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【整装不洗】千禧圣女果",
+      "spec": "约半斤",
+      "price": 5.8,
+      "sales": 18,
+      "orders": 14,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【自选干噎】草莓酸奶碗",
+      "spec": "约200g",
+      "price": 18.8,
+      "sales": 17,
+      "orders": 16,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【现榨果汁】西瓜汁",
+      "spec": "350ml",
+      "price": 13.8,
+      "sales": 16,
+      "orders": 14,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【果切】佳沛金果",
+      "spec": "两个切盒（约220g）",
+      "price": 17.8,
+      "sales": 16,
+      "orders": 16,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【四拼】草莓+西瓜+哈密瓜+甜瓜",
+      "spec": "600g",
+      "price": 19.8,
+      "sales": 16,
+      "orders": 15,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【暖冬限定】豪华自选五拼果盒",
+      "spec": "500g",
+      "price": 18.8,
+      "sales": 15,
+      "orders": 15,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【原味干噎】芒果柚子蓝莓干噎酸奶碗（苹果肉桂味）",
+      "spec": "约170g",
+      "price": 15.8,
+      "sales": 15,
+      "orders": 11,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【整果】香蕉",
+      "spec": "约1斤",
+      "price": 5.8,
+      "sales": 15,
+      "orders": 14,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【岭南特色】南姜豪华自选酸嘢果盒",
+      "spec": "500g",
+      "price": 18.8,
+      "sales": 15,
+      "orders": 15,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【三拼】即食绿果+芒果+哈密瓜",
+      "spec": "350g",
+      "price": 12.8,
+      "sales": 15,
+      "orders": 15,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【双拼】即食绿果+橙子",
+      "spec": "350g",
+      "price": 9.8,
+      "sales": 15,
+      "orders": 14,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【三拼】金果+红心火龙果+芒果",
+      "spec": "350g",
+      "price": 15.8,
+      "sales": 14,
+      "orders": 4,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【果切】秋月梨(易氧化)",
+      "spec": "350g",
+      "price": 9.8,
+      "sales": 14,
+      "orders": 14,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【一小碗酸奶】草莓混合酸奶捞",
+      "spec": "250g",
+      "price": 10.8,
+      "sales": 14,
+      "orders": 11,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【双拼】凤梨+脆柿（易氧化）",
+      "spec": "350g",
+      "price": 10.8,
+      "sales": 14,
+      "orders": 14,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【新鲜剥肉】金枕榴莲",
+      "spec": "约140-150g",
+      "price": 37.8,
+      "sales": 14,
+      "orders": 14,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【现榨果汁】橙汁",
+      "spec": "350ml",
+      "price": 12.8,
+      "sales": 14,
+      "orders": 12,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【果切】橙子",
+      "spec": "350g",
+      "price": 9.8,
+      "sales": 14,
+      "orders": 14,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【一碗酸奶】榴莲芒果混合酸奶捞",
+      "spec": "250g",
+      "price": 15.8,
+      "sales": 13,
+      "orders": 13,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【原味干噎】菠萝蜜夹干噎酸奶",
+      "spec": "200g",
+      "price": 17.8,
+      "sales": 13,
+      "orders": 12,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【果切】红心火龙果",
+      "spec": "500g",
+      "price": 8.8,
+      "sales": 13,
+      "orders": 12,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【双拼】绿果+红心火龙果",
+      "spec": "350g",
+      "price": 10.8,
+      "sales": 12,
+      "orders": 12,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【单切尖果】红琇苹果",
+      "spec": "200g",
+      "price": 8.9,
+      "sales": 12,
+      "orders": 10,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【果切】秋月梨(易氧化)",
+      "spec": "500g",
+      "price": 12.8,
+      "sales": 11,
+      "orders": 11,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【整装】精品蓝莓",
+      "spec": "1盒",
+      "price": 14.8,
+      "sales": 11,
+      "orders": 11,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【整果】砂糖橘",
+      "spec": "1斤",
+      "price": 8.8,
+      "sales": 10,
+      "orders": 10,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【商务五拼】凤梨+橙子+阳光玫瑰+秋月梨（易氧化）+红心火龙果",
+      "spec": "1000g",
+      "price": 36.8,
+      "sales": 10,
+      "orders": 10,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【整装不洗】千禧圣女果",
+      "spec": "约1斤",
+      "price": 8.8,
+      "sales": 10,
+      "orders": 10,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【四拼】即食绿果+秋月梨（易氧化）+苹果+芒果",
+      "spec": "600g",
+      "price": 20.8,
+      "sales": 9,
+      "orders": 9,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【果切】红心芭乐",
+      "spec": "350g",
+      "price": 11.8,
       "sales": 9,
       "orders": 9,
       "category": "📦 经典果切"
     },
     {
-      "name": "【现榨果汁】秋月梨汁",
-      "spec": "350ml",
+      "name": "【双拼】橙子+秋月梨（易氧化）",
+      "spec": "350g",
+      "price": 9.8,
+      "sales": 9,
+      "orders": 9,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【草莓乌梅系列】",
+      "spec": "草莓乌梅+凤梨乌梅+乌梅小番茄.300g",
+      "price": 18.8,
+      "sales": 9,
+      "orders": 9,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【果切】红心芭乐",
+      "spec": "500g",
       "price": 15.8,
       "sales": 9,
-      "orders": 7,
+      "orders": 9,
       "category": "📦 经典果切"
     },
     {
@@ -1127,93 +1071,69 @@
       "spec": "约1斤",
       "price": 9.8,
       "sales": 9,
-      "orders": 9,
+      "orders": 7,
       "category": "💎 高客单"
     },
     {
-      "name": "【整装不洗】草莓",
-      "spec": "250g",
-      "price": 21.8,
-      "sales": 9,
-      "orders": 8,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【双拼】红柚+哈密瓜.350g",
-      "spec": "350g",
-      "price": 12.8,
+      "name": "【现榨果汁】橙汁秋月梨汁（易氧化）",
+      "spec": "500ml",
+      "price": 16.8,
       "sales": 8,
-      "orders": 8,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【新鲜剥肉】金枕榴莲",
-      "spec": "450g",
-      "price": 86.8,
-      "sales": 8,
-      "orders": 8,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【新鲜剥肉】金枕榴莲",
-      "spec": "约140-150g",
-      "price": 32.8,
-      "sales": 8,
-      "orders": 8,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【乐享桶】缤纷瓜瓜桶（西瓜+哈密瓜+甜瓜+凤梨）",
-      "spec": "含桶约1000g",
-      "price": 22.8,
-      "sales": 8,
-      "orders": 8,
-      "category": "🎯 当家爆款"
-    },
-    {
-      "name": "【果切】脆柿（易氧化）",
-      "spec": "350g",
-      "price": 9.8,
-      "sales": 8,
-      "orders": 8,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【整果】金秋砂糖橘",
-      "spec": "1斤",
-      "price": 12.8,
-      "sales": 8,
-      "orders": 8,
+      "orders": 7,
       "category": "📦 经典果切"
     },
     {
       "name": "【果切】红心火龙果",
       "spec": "250g",
-      "price": 7.8,
+      "price": 4.8,
       "sales": 8,
       "orders": 8,
       "category": "📦 经典果切"
     },
     {
-      "name": "【四拼】即食绿果+秋月梨（易氧化）+苹果+芒果",
-      "spec": "600g",
-      "price": 20.8,
+      "name": "【现榨果汁】红心火龙果秋月梨汁（易氧化）",
+      "spec": "500ml",
+      "price": 16.8,
       "sales": 8,
-      "orders": 8,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【乐享桶】甜蜜瓜瓜桶（西瓜+甜瓜+哈密瓜",
-      "spec": "含桶约1000g",
-      "price": 20.8,
-      "sales": 7,
-      "orders": 7,
-      "category": "🎯 当家爆款"
+      "orders": 6,
+      "category": "📦 经典果切"
     },
     {
       "name": "【南姜酸嘢】南姜自选混合酸嘢",
       "spec": "150g",
-      "price": 10.8,
+      "price": 8.8,
+      "sales": 8,
+      "orders": 8,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【商务五拼】西瓜+哈密瓜+甜瓜+芒果+乌梅小番茄",
+      "spec": "1000g",
+      "price": 36.8,
+      "sales": 8,
+      "orders": 7,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【开孔】泰国椰青.1个",
+      "spec": "1个",
+      "price": 12.8,
+      "sales": 8,
+      "orders": 7,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【现榨果汁】凤梨秋月梨汁",
+      "spec": "350ml",
+      "price": 13.8,
+      "sales": 7,
+      "orders": 6,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【玫瑰干噎】秋月梨夹干噎酸奶",
+      "spec": "200g",
+      "price": 13.8,
       "sales": 7,
       "orders": 7,
       "category": "🆕 网红创新"
@@ -1223,400 +1143,304 @@
       "spec": "4个",
       "price": 14.8,
       "sales": 7,
+      "orders": 7,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【整装】红心猕猴桃",
+      "spec": "1个",
+      "price": 4.8,
+      "sales": 7,
       "orders": 5,
       "category": "💎 高客单"
-    },
-    {
-      "name": "【冷冻】榴莲.100g/盒（包装随机）",
-      "spec": "1盒",
-      "price": 22.8,
-      "sales": 7,
-      "orders": 4,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【现榨果汁】橙汁秋月梨汁（易氧化）",
-      "spec": "350ml",
-      "price": 13.8,
-      "sales": 7,
-      "orders": 7,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】红心芭乐",
-      "spec": "350g",
-      "price": 12.8,
-      "sales": 6,
-      "orders": 6,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【整装不洗】千禧圣女果",
-      "spec": "约250g",
-      "price": 9.8,
-      "sales": 6,
-      "orders": 6,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【草莓乌梅系列】",
-      "spec": "草莓乌梅.200g",
-      "price": 18.8,
-      "sales": 6,
-      "orders": 6,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【三拼taco】草莓+红柚芒果+阳光玫瑰干噎酸奶塔可",
-      "spec": "约190g",
-      "price": 18.8,
-      "sales": 6,
-      "orders": 6,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【双拼】秋月梨（易氧化）+红柚",
-      "spec": "350g",
-      "price": 13.8,
-      "sales": 6,
-      "orders": 6,
-      "category": "🥗 拼盘套餐"
     },
     {
       "name": "【果奶】草莓奶昔",
       "spec": "350ml",
       "price": 16.8,
-      "sales": 6,
+      "sales": 7,
+      "orders": 7,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【整装】红富士苹果",
+      "spec": "约2斤",
+      "price": 16.8,
+      "sales": 7,
+      "orders": 4,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【水果taco】草莓蓝莓干噎酸奶塔可",
+      "spec": "约65g",
+      "price": 8.8,
+      "sales": 7,
       "orders": 5,
       "category": "🆕 网红创新"
     },
     {
-      "name": "【切片】甘蔗",
-      "spec": "250g",
+      "name": "【果切】羊角蜜",
+      "spec": "500g",
+      "price": 11.8,
+      "sales": 7,
+      "orders": 6,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【整果】金秋砂糖橘",
+      "spec": "2斤",
+      "price": 14.8,
+      "sales": 7,
+      "orders": 6,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【整装】即食绿果",
+      "spec": "1个",
+      "price": 3.8,
+      "sales": 6,
+      "orders": 5,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【商务五拼】绿果+橙子+乌梅小番茄+凤梨+秋月梨",
+      "spec": "1000g",
+      "price": 36.8,
+      "sales": 6,
+      "orders": 6,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【果切】羊角蜜",
+      "spec": "350g",
       "price": 8.8,
       "sales": 6,
       "orders": 6,
       "category": "📦 经典果切"
     },
     {
-      "name": "【现榨果汁】绿果秋月梨汁(易氧化)",
-      "spec": "350ml",
-      "price": 12.8,
-      "sales": 5,
-      "orders": 5,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【四拼】JJ车厘子+凤梨+红火+哈密瓜",
-      "spec": "600g",
-      "price": 28.8,
-      "sales": 5,
-      "orders": 5,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【整装】红富士苹果",
-      "spec": "约2斤",
-      "price": 19.8,
-      "sales": 5,
-      "orders": 5,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【整装】精品蜜桔",
-      "spec": "2斤",
-      "price": 9.8,
-      "sales": 5,
-      "orders": 4,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【整果】金秋砂糖橘",
-      "spec": "2斤",
-      "price": 21.8,
-      "sales": 5,
-      "orders": 5,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【三拼】红柚+芒果+西瓜",
+      "name": "【果切】甜瓜",
       "spec": "350g",
-      "price": 12.8,
-      "sales": 5,
-      "orders": 5,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【整装】即食绿果",
-      "spec": "1个",
-      "price": 3.8,
-      "sales": 5,
-      "orders": 5,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【果切】红心火龙果",
-      "spec": "500g",
-      "price": 12.8,
-      "sales": 5,
-      "orders": 5,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】佳沛金果",
-      "spec": "220g",
-      "price": 18.8,
-      "sales": 5,
-      "orders": 5,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【三拼】JJ车厘子+西瓜+哈密瓜",
-      "spec": "350g",
-      "price": 26.8,
-      "sales": 5,
-      "orders": 5,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【果切】佳沛金果",
-      "spec": "两个切盒（约220g）",
-      "price": 17.8,
-      "sales": 5,
-      "orders": 5,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【现榨果汁】绿果秋月梨汁(易氧化)",
-      "spec": "500ml",
-      "price": 15.8,
-      "sales": 5,
-      "orders": 5,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【菠萝蜜抱草莓系列】",
-      "spec": "菠萝蜜抱草莓+乌梅小番茄.300g",
-      "price": 14.8,
-      "sales": 4,
-      "orders": 4,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【现榨果汁】红心火龙果秋月梨汁（易氧化）",
-      "spec": "350ml",
-      "price": 13.8,
-      "sales": 4,
-      "orders": 3,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【整装不洗】丹东草莓",
-      "spec": "250g",
-      "price": 21.8,
-      "sales": 4,
-      "orders": 4,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【现榨果汁】秋月梨汁",
-      "spec": "500ml",
-      "price": 18.8,
-      "sales": 4,
-      "orders": 4,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【现榨果汁】凤梨秋月梨汁",
-      "spec": "500ml",
-      "price": 16.8,
-      "sales": 4,
-      "orders": 3,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【酸嘢拼拼】豪华单人果盒（自选口味）",
-      "spec": "约500g",
-      "price": 18.8,
-      "sales": 4,
-      "orders": 4,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【礼盒】红心芭乐.约2斤",
-      "spec": "1箱（2斤）",
-      "price": 15.0,
-      "sales": 4,
-      "orders": 3,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【现榨果汁】红心火龙果秋月梨汁（易氧化）",
-      "spec": "500ml",
-      "price": 16.8,
-      "sales": 4,
-      "orders": 3,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【百香果酸嘢系列】",
-      "spec": "红心芭乐+芒果.150g",
-      "price": 14.8,
-      "sales": 4,
-      "orders": 4,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【三拼】西瓜+芒果+红火",
-      "spec": "350g",
-      "price": 11.8,
-      "sales": 4,
-      "orders": 4,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【四拼】草莓+JJ车厘子+绿果+芒果",
-      "spec": "600g",
-      "price": 43.8,
-      "sales": 4,
-      "orders": 4,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【整装】蜜桔",
-      "spec": "2斤",
-      "price": 13.8,
-      "sales": 4,
-      "orders": 3,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【三拼】凤梨+即食绿果+橙子",
-      "spec": "350g",
-      "price": 10.8,
-      "sales": 4,
-      "orders": 4,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【草莓乌梅系列】",
-      "spec": "草莓乌梅+乌梅小番茄.300g",
-      "price": 16.8,
-      "sales": 4,
-      "orders": 4,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【果切】脆柿（易氧化）",
-      "spec": "250g",
       "price": 7.8,
-      "sales": 4,
-      "orders": 4,
+      "sales": 6,
+      "orders": 6,
       "category": "📦 经典果切"
     },
     {
-      "name": "【口味自选】草莓酸嘢杯",
-      "spec": "150g",
-      "price": 14.8,
-      "sales": 4,
-      "orders": 4,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【商务五拼】JJ车厘子+凤梨+西瓜+甜瓜+红心火龙果",
-      "spec": "1000g",
-      "price": 49.8,
-      "sales": 4,
-      "orders": 4,
+      "name": "【新鲜剥肉】金枕榴莲",
+      "spec": "约200~220g",
+      "price": 54.8,
+      "sales": 6,
+      "orders": 6,
       "category": "💎 高客单"
-    },
-    {
-      "name": "【整装】精品蓝莓1盒",
-      "spec": "125g",
-      "price": 8.8,
-      "sales": 4,
-      "orders": 4,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【商务五拼】凤梨+橙子+阳光玫瑰+秋月梨（易氧化）+红心火龙果",
-      "spec": "1000g",
-      "price": 36.8,
-      "sales": 4,
-      "orders": 3,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【水果taco】草莓蓝莓干噎酸奶塔可",
-      "spec": "约65g",
-      "price": 12.8,
-      "sales": 4,
-      "orders": 4,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【三拼】金果+红心火龙果+芒果",
-      "spec": "350g",
-      "price": 15.8,
-      "sales": 3,
-      "orders": 3,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【百香茉莉酸嘢系列】",
-      "spec": "芒果.150g",
-      "price": 12.8,
-      "sales": 3,
-      "orders": 3,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【双拼】即食绿果+橙子",
-      "spec": "350g",
-      "price": 9.8,
-      "sales": 3,
-      "orders": 3,
-      "category": "🥗 拼盘套餐"
     },
     {
       "name": "【自选】草莓酸嘢混合杯",
       "spec": "150g",
       "price": 13.8,
-      "sales": 3,
-      "orders": 3,
+      "sales": 6,
+      "orders": 6,
       "category": "🆕 网红创新"
     },
     {
-      "name": "【三拼】蓝莓+西瓜+橙子",
-      "spec": "350g",
+      "name": "【现榨果汁】秋月梨汁",
+      "spec": "350ml",
       "price": 15.8,
-      "sales": 3,
+      "sales": 6,
+      "orders": 6,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【酸嘢拼拼】豪华单人果盒（自选口味）",
+      "spec": "约500g",
+      "price": 14.8,
+      "sales": 6,
+      "orders": 5,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【整装】精品蜜桔",
+      "spec": "1斤",
+      "price": 5.8,
+      "sales": 5,
+      "orders": 5,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【四拼】JJ车厘子+凤梨+红火+哈密瓜",
+      "spec": "600g",
+      "price": 34.8,
+      "sales": 5,
+      "orders": 5,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "原切香蕉片.1包",
+      "spec": ".",
+      "price": 2.8,
+      "sales": 5,
+      "orders": 4,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【整果】香蕉",
+      "spec": "约2斤",
+      "price": 9.8,
+      "sales": 5,
+      "orders": 5,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【整装】即食绿果",
+      "spec": "4个",
+      "price": 12.8,
+      "sales": 5,
+      "orders": 4,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【剥肉】菠萝蜜.350g",
+      "spec": "350g",
+      "price": 8.8,
+      "sales": 5,
       "orders": 3,
       "category": "🥗 拼盘套餐"
     },
     {
-      "name": "【三拼taco】草莓蓝莓+芒果蓝莓+阳光玫瑰蓝莓干噎酸奶塔可",
-      "spec": "约190g",
+      "name": "【整果】进口香蕉",
+      "spec": "约2斤",
+      "price": 9.8,
+      "sales": 5,
+      "orders": 3,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【乐享桶】缤纷瓜瓜桶（西瓜+哈密瓜+甜瓜+凤梨）",
+      "spec": "含桶约1000g",
+      "price": 22.8,
+      "sales": 5,
+      "orders": 5,
+      "category": "🎯 当家爆款"
+    },
+    {
+      "name": "【乐享桶】甜蜜瓜瓜桶（西瓜+甜瓜+哈密瓜",
+      "spec": "含桶约1000g",
+      "price": 20.8,
+      "sales": 5,
+      "orders": 4,
+      "category": "🎯 当家爆款"
+    },
+    {
+      "name": "【整装】脆蜜金柑",
+      "spec": "约半斤",
+      "price": 10.8,
+      "sales": 4,
+      "orders": 4,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【自选】草莓酸嘢混合杯",
+      "spec": "340g",
+      "price": 16.8,
+      "sales": 4,
+      "orders": 4,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【整装】脆蜜金柑",
+      "spec": "约1斤",
+      "price": 18.8,
+      "sales": 4,
+      "orders": 4,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【现榨果汁】阳光玫瑰秋月梨汁（易氧化）",
+      "spec": "500ml",
+      "price": 18.8,
+      "sales": 4,
+      "orders": 4,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【冷冻】榴莲.100g/盒（包装随机）",
+      "spec": "1盒",
       "price": 19.8,
+      "sales": 4,
+      "orders": 4,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【整果】金秋砂糖橘",
+      "spec": "1斤",
+      "price": 8.8,
+      "sales": 4,
+      "orders": 4,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【现榨果汁】橙汁秋月梨汁（易氧化）",
+      "spec": "350ml",
+      "price": 13.8,
+      "sales": 4,
+      "orders": 4,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【整装】精品蜜桔",
+      "spec": "2斤",
+      "price": 9.8,
+      "sales": 4,
+      "orders": 4,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【现榨果汁】绿果秋月梨汁(易氧化)",
+      "spec": "500ml",
+      "price": 15.8,
       "sales": 3,
       "orders": 3,
-      "category": "🆕 网红创新"
+      "category": "📦 经典果切"
     },
     {
       "name": "【百香果酸嘢系列】",
       "spec": "青芒条主题酸嘢杯.340g",
-      "price": 15.8,
+      "price": 8.8,
       "sales": 3,
       "orders": 3,
       "category": "🆕 网红创新"
     },
     {
-      "name": "【整装】蜜桔",
-      "spec": "1斤",
-      "price": 8.8,
+      "name": "【菠萝蜜抱草莓系列】",
+      "spec": "菠萝蜜抱草莓+凤梨乌梅.300g",
+      "price": 14.8,
       "sales": 3,
       "orders": 3,
-      "category": "💎 高客单"
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【南姜酸嘢】南姜自选混合酸嘢",
+      "spec": "340g",
+      "price": 12.8,
+      "sales": 3,
+      "orders": 3,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【海盐青柠系列】",
+      "spec": "秋月梨.150g",
+      "price": 7.8,
+      "sales": 3,
+      "orders": 1,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【草莓乌梅系列】",
+      "spec": "草莓乌梅+乌梅小番茄.300g",
+      "price": 14.8,
+      "sales": 3,
+      "orders": 3,
+      "category": "🆕 网红创新"
     },
     {
       "name": "【果切】红颜草莓",
@@ -1627,348 +1451,196 @@
       "category": "📦 经典果切"
     },
     {
-      "name": "【整装】脆蜜金柑",
-      "spec": "约半斤",
-      "price": 10.8,
-      "sales": 3,
-      "orders": 3,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【现榨果汁】阳光玫瑰秋月梨汁（易氧化）",
-      "spec": "350ml",
-      "price": 15.8,
-      "sales": 3,
-      "orders": 3,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【整装不洗】千禧圣女果",
-      "spec": "约500g",
-      "price": 13.8,
-      "sales": 3,
-      "orders": 3,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【双拼】橙子+秋月梨（易氧化）",
+      "name": "【三拼】JJ车厘子+西瓜+哈密瓜",
       "spec": "350g",
-      "price": 9.8,
+      "price": 21.8,
       "sales": 3,
       "orders": 3,
       "category": "🥗 拼盘套餐"
     },
     {
-      "name": "【整装】脆蜜金柑",
-      "spec": "约1斤",
+      "name": "【三拼taco】草莓蓝莓+芒果蓝莓+阳光玫瑰蓝莓干噎酸奶塔可",
+      "spec": "约190g",
       "price": 18.8,
-      "sales": 3,
-      "orders": 3,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【现榨果汁】橙汁秋月梨汁（易氧化）",
-      "spec": "500ml",
-      "price": 16.8,
-      "sales": 3,
-      "orders": 3,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【果切】佳沛金果",
-      "spec": "350g",
-      "price": 25.8,
-      "sales": 3,
-      "orders": 2,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【整装】精品蜜桔",
-      "spec": "1斤",
-      "price": 5.8,
-      "sales": 3,
-      "orders": 3,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【果切】羊角蜜",
-      "spec": "350g",
-      "price": 13.8,
-      "sales": 3,
-      "orders": 3,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【玫瑰干噎】凤梨夹干噎酸奶",
-      "spec": "200g",
-      "price": 15.8,
       "sales": 3,
       "orders": 3,
       "category": "🆕 网红创新"
     },
     {
-      "name": "【整装】即食绿果",
-      "spec": "4个",
-      "price": 12.8,
+      "name": "碱水面包干.1包",
+      "spec": ".",
+      "price": 3.8,
       "sales": 3,
       "orders": 3,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【整装】佳沛金果",
-      "spec": "4粒",
-      "price": 34.9,
-      "sales": 2,
-      "orders": 2,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【果切】红心芭乐",
-      "spec": "500g",
-      "price": 15.8,
-      "sales": 2,
-      "orders": 2,
       "category": "📦 经典果切"
     },
     {
-      "name": "【整装】佳沛金果",
-      "spec": "1个",
-      "price": 8.8,
-      "sales": 2,
-      "orders": 1,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【整装】佳沛金果",
-      "spec": "4个",
-      "price": 32.8,
+      "name": "【原味干噎】阳光玫瑰夹干噎酸奶",
+      "spec": "170g",
+      "price": 11.8,
       "sales": 2,
       "orders": 2,
-      "category": "💎 高客单"
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【原味干噎】草莓芒果蓝莓干噎酸奶碗",
+      "spec": "约170g",
+      "price": 16.8,
+      "sales": 2,
+      "orders": 2,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【原味干噎】凤梨夹干噎酸奶",
+      "spec": "200g",
+      "price": 15.8,
+      "sales": 2,
+      "orders": 2,
+      "category": "🆕 网红创新"
     },
     {
       "name": "【菠萝蜜抱草莓系列】",
       "spec": "菠萝蜜抱草莓+乌梅小番茄+凤梨乌梅.300g",
-      "price": 15.8,
-      "sales": 2,
-      "orders": 2,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【三拼】芒果+红柚+秋月梨(易氧化)",
-      "spec": "350g",
-      "price": 14.8,
-      "sales": 2,
-      "orders": 2,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【三拼】即食绿果+芒果+哈密瓜",
-      "spec": "350g",
-      "price": 12.8,
-      "sales": 2,
-      "orders": 2,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【整果】一整个黑钻凤梨.约3斤",
-      "spec": "约3斤",
-      "price": 28.0,
+      "price": 16.8,
       "sales": 2,
       "orders": 2,
       "category": "📦 经典果切"
     },
     {
       "name": "【菠萝蜜抱草莓系列】",
-      "spec": "菠萝蜜抱草莓+凤梨乌梅.300g",
-      "price": 14.8,
+      "spec": "菠萝蜜抱草莓+乌梅小番茄.300g",
+      "price": 12.8,
       "sales": 2,
       "orders": 2,
       "category": "📦 经典果切"
     },
     {
-      "name": "【现榨果汁】黄瓜秋月梨汁",
-      "spec": "350ml",
+      "name": "【三拼】JJ车厘子+凤梨+甜瓜",
+      "spec": "350g",
+      "price": 21.8,
+      "sales": 2,
+      "orders": 2,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【口味自选】草莓酸嘢杯",
+      "spec": "150g",
+      "price": 14.8,
+      "sales": 2,
+      "orders": 2,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【整装】赣南脐橙",
+      "spec": "约2斤",
+      "price": 15.8,
+      "sales": 2,
+      "orders": 2,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【现榨果汁】凤梨秋月梨汁",
+      "spec": "500ml",
       "price": 16.8,
       "sales": 2,
       "orders": 2,
       "category": "📦 经典果切"
     },
     {
-      "name": "【现榨果汁】阳光玫瑰秋月梨汁（易氧化）",
+      "name": "【海盐青柠系列】",
+      "spec": "阳光玫瑰.150g",
+      "price": 7.8,
+      "sales": 2,
+      "orders": 2,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【整装】赣南脐橙",
+      "spec": "约1斤",
+      "price": 8.8,
+      "sales": 2,
+      "orders": 2,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【海盐青柠系列】",
+      "spec": "凤梨+秋月梨.150g",
+      "price": 8.8,
+      "sales": 2,
+      "orders": 2,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【新鲜剥肉】金枕榴莲",
+      "spec": "450g",
+      "price": 94.8,
+      "sales": 2,
+      "orders": 2,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【海盐青柠系列】",
+      "spec": "凤梨+秋月梨.340g",
+      "price": 12.8,
+      "sales": 2,
+      "orders": 2,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【百香果酸嘢系列】",
+      "spec": "红心芭乐+芒果.150g",
+      "price": 8.8,
+      "sales": 2,
+      "orders": 2,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【百香果酸嘢系列】",
+      "spec": "凤梨.150g",
+      "price": 7.8,
+      "sales": 2,
+      "orders": 2,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【现榨果汁】绿果秋月梨汁(易氧化)",
+      "spec": "350ml",
+      "price": 14.8,
+      "sales": 2,
+      "orders": 2,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【现榨果汁】秋月梨汁",
       "spec": "500ml",
       "price": 18.8,
       "sales": 2,
-      "orders": 1,
+      "orders": 2,
       "category": "📦 经典果切"
-    },
-    {
-      "name": "【乐享桶】甘蔗桶（去皮去节）",
-      "spec": "含桶约1000g",
-      "price": 17.8,
-      "sales": 2,
-      "orders": 2,
-      "category": "🎯 当家爆款"
-    },
-    {
-      "name": "【商务五拼】金果+西瓜+哈密瓜+芒果+阳光玫瑰",
-      "spec": "1000g",
-      "price": 39.8,
-      "sales": 2,
-      "orders": 2,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【百香果酸嘢系列】",
-      "spec": "芒果.150g",
-      "price": 12.8,
-      "sales": 2,
-      "orders": 2,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【剥肉】菠萝蜜.350g",
-      "spec": "350g",
-      "price": 8.8,
-      "sales": 2,
-      "orders": 2,
-      "category": "🥗 拼盘套餐"
     },
     {
       "name": "【海盐青柠系列】",
-      "spec": "苹果.150g",
-      "price": 7.8,
-      "sales": 2,
-      "orders": 1,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【南姜酸嘢】南姜自选混合酸嘢",
-      "spec": "340g",
-      "price": 12.8,
-      "sales": 2,
-      "orders": 2,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【双拼】绿果+红心火龙果",
-      "spec": "350g",
-      "price": 10.8,
+      "spec": "苹果+秋月梨+黄瓜.340g",
+      "price": 13.8,
       "sales": 2,
       "orders": 2,
       "category": "🥗 拼盘套餐"
     },
     {
-      "name": "【整装】爱媛橙.4斤",
-      "spec": "4斤",
+      "name": "【整装】精品蓝莓1盒",
+      "spec": "125g",
       "price": 8.8,
-      "sales": 1,
-      "orders": 1,
+      "sales": 2,
+      "orders": 2,
       "category": "💎 高客单"
     },
     {
-      "name": "【百香果酸嘢系列】",
-      "spec": "凤梨.150g",
-      "price": 12.8,
-      "sales": 1,
-      "orders": 1,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【整装不洗】千禧圣女果",
-      "spec": "约1斤",
-      "price": 8.8,
-      "sales": 1,
-      "orders": 1,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【整装不洗】千禧圣女果",
-      "spec": "约半斤",
-      "price": 5.8,
-      "sales": 1,
-      "orders": 1,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【百香茉莉酸嘢系列】",
-      "spec": "凤梨主题酸嘢杯.340g",
-      "price": 16.8,
-      "sales": 1,
-      "orders": 1,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【玫瑰干噎自选】",
-      "spec": "约170g",
-      "price": 17.8,
-      "sales": 1,
-      "orders": 1,
-      "category": "📦 经典果切"
-    },
-    {
-      "name": "【整装】橙子",
-      "spec": "1斤",
+      "name": "【整果】砂糖橘",
+      "spec": "2斤",
       "price": 14.8,
       "sales": 1,
       "orders": 1,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【整装】橙子",
-      "spec": "2斤",
-      "price": 24.8,
-      "sales": 1,
-      "orders": 1,
-      "category": "💎 高客单"
-    },
-    {
-      "name": "【双拼】凤梨+脆柿（易氧化）",
-      "spec": "350g",
-      "price": 10.8,
-      "sales": 1,
-      "orders": 1,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【大四拼】随心搭.约600g",
-      "spec": "约600g",
-      "price": 20.9,
-      "sales": 1,
-      "orders": 1,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【自选】草莓酸嘢混合杯",
-      "spec": "340g",
-      "price": 16.8,
-      "sales": 1,
-      "orders": 1,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【海盐青柠系列】",
-      "spec": "凤梨.150g",
-      "price": 7.8,
-      "sales": 1,
-      "orders": 1,
-      "category": "🥗 拼盘套餐"
-    },
-    {
-      "name": "【草莓乌梅系列】",
-      "spec": "草莓乌梅+凤梨乌梅+乌梅小番茄.300g",
-      "price": 17.8,
-      "sales": 1,
-      "orders": 1,
-      "category": "🆕 网红创新"
-    },
-    {
-      "name": "【商务五拼】蓝莓+西瓜+甜瓜+红心火龙果+秋月梨（易氧化）",
-      "spec": "1000g",
-      "price": 39.8,
-      "sales": 1,
-      "orders": 1,
-      "category": "💎 高客单"
+      "category": "📦 经典果切"
     },
     {
       "name": "【整果】砂糖橘.2斤",
@@ -1979,12 +1651,236 @@
       "category": "📦 经典果切"
     },
     {
+      "name": "【整果】红心芭乐",
+      "spec": "2个",
+      "price": 16.0,
+      "sales": 1,
+      "orders": 1,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【整装】佳沛金果",
+      "spec": "1个",
+      "price": 8.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【百香茉莉酸嘢系列】",
+      "spec": "红心芭乐主题酸嘢杯.340g",
+      "price": 11.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【整装】橙子",
+      "spec": "约1斤",
+      "price": 8.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【星耀爱心礼盒】红颜草莓+蓝莓爱心礼盒赠贺卡一张",
+      "spec": "带盒约760g",
+      "price": 66.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【大星耀礼盒】平安果-苹果+橙子+红颜草莓赠贺卡一张",
+      "spec": "约1150g",
+      "price": 69.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【星耀爱心礼盒】JJ车厘子爱心礼盒赠贺卡一张",
+      "spec": "带盒约800g",
+      "price": 76.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【星耀】平安果-苹果1盒+【星耀爱心礼盒】红颜草莓+蓝莓赠贺卡一张",
+      "spec": "带盒约760g",
+      "price": 88.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【星耀】平安果-苹果1盒+【星耀爱心礼盒】JJ车厘子爱心礼盒赠贺卡一张",
+      "spec": "带盒约800g",
+      "price": 88.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【星耀】平安果-苹果1盒+【大星耀礼盒】红颜草莓+JJ车厘子礼盒赠贺卡一张",
+      "spec": "带盒约1000g",
+      "price": 98.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "小米锅巴(香辣味).2包",
+      "spec": ".",
+      "price": 4.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【开孔】泰国椰青",
+      "spec": "1个",
+      "price": 9.9,
+      "sales": 1,
+      "orders": 1,
+      "category": "📦 经典果切"
+    },
+    {
       "name": "【海盐青柠系列】",
-      "spec": "苹果+秋月梨.340g",
-      "price": 12.8,
+      "spec": "凤梨+黄瓜.340g",
+      "price": 14.8,
       "sales": 1,
       "orders": 1,
       "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【大三拼】随心搭.600g",
+      "spec": "600g",
+      "price": 24.9,
+      "sales": 1,
+      "orders": 1,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【切片】甘蔗.250g",
+      "spec": "250g",
+      "price": 8.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【百香茉莉酸嘢系列】",
+      "spec": "芒果.150g",
+      "price": 9.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【海盐青柠系列】",
+      "spec": "凤梨.150g",
+      "price": 7.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【海盐青柠系列】",
+      "spec": "苹果.150g",
+      "price": 7.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "🥗 拼盘套餐"
+    },
+    {
+      "name": "【原味干噎】芒果柚子蓝莓干噎酸奶碗",
+      "spec": "约170g",
+      "price": 15.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【玫瑰干噎】菠萝蜜夹干噎酸奶",
+      "spec": "200g",
+      "price": 17.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【整装不洗】 巨峰葡萄",
+      "spec": "1斤",
+      "price": 11.9,
+      "sales": 1,
+      "orders": 1,
+      "category": "💎 高客单"
+    },
+    {
+      "name": "【现榨果汁】红心火龙果秋月梨汁（易氧化）",
+      "spec": "350ml",
+      "price": 14.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【现榨果汁】阳光玫瑰秋月梨汁（易氧化）",
+      "spec": "350ml",
+      "price": 15.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【百香果酸嘢系列】",
+      "spec": "芒果.150g",
+      "price": 10.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【百香茉莉酸嘢系列】",
+      "spec": "凤梨.150g",
+      "price": 7.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【百香茉莉酸嘢系列】",
+      "spec": "凤梨主题酸嘢杯.340g",
+      "price": 11.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "【礼盒】红心芭乐.约2斤",
+      "spec": "1箱（2斤）",
+      "price": 15.0,
+      "sales": 1,
+      "orders": 1,
+      "category": "📦 经典果切"
+    },
+    {
+      "name": "【百香茉莉酸嘢系列】",
+      "spec": "阳光玫瑰.150g",
+      "price": 7.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "🆕 网红创新"
+    },
+    {
+      "name": "青柠味薯条脆.2包",
+      "spec": ".",
+      "price": 4.8,
+      "sales": 1,
+      "orders": 1,
+      "category": "📦 经典果切"
     }
   ]
 }
